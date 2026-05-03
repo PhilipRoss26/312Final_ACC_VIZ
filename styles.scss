@@ -1,0 +1,206 @@
+// Purdue-ish colors + a few grays. Compile to styles.css when you change this:
+//   npx sass styles.scss styles.css --no-source-map
+$purdue-black: #000000;
+$purdue-gold: #cfb991;
+$purdue-gold-dark: #b7a57d;
+$bg-light: #f8f9fa;
+$card-border: #dee2e6;
+$footer-ink: #1a1a1a;
+$text-muted-bootstrap: #6c757d;
+$body-text: #343a40;
+$ink-strong: #1a1a1a;
+
+body {
+  background: $bg-light;
+}
+
+.acc-navbar {
+  background: $purdue-black;
+
+  .navbar-brand,
+  .nav-link {
+    color: #ffffff;
+  }
+
+  .nav-link:hover,
+  .nav-link:focus,
+  .navbar-nav .nav-link.active {
+    color: $purdue-gold;
+  }
+}
+
+.home-hero__img {
+  display: block;
+  width: 100%;
+  max-height: min(520px, 72vh);
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid $card-border;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -3rem;
+  z-index: 2000;
+  background: $purdue-gold;
+  color: $purdue-black;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.25rem;
+  text-decoration: none;
+
+  &:focus {
+    top: 0.5rem;
+  }
+}
+
+.major-card {
+  --bs-card-border-color: #{$purdue-gold};
+
+  img {
+    height: 190px;
+    object-fit: cover;
+  }
+
+  .card-text {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+}
+
+.quiz-section {
+  --bs-border-color: #{$purdue-gold};
+  background: #ffffff;
+}
+
+.question-card {
+  background: #ffffff;
+  border: 1px solid $card-border;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.letter-spacing-sm {
+  letter-spacing: 0.045em;
+}
+
+.modal-major-blurb {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  margin-bottom: 1rem;
+}
+
+.modal-course-section {
+  margin-bottom: 0.5rem;
+}
+
+.modal-section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: $text-muted-bootstrap;
+  margin-bottom: 0.5rem;
+}
+
+.modal-career-list {
+  line-height: 1.5;
+}
+
+.modal-career-item {
+  margin-bottom: 0.35rem;
+  color: $body-text;
+}
+
+.major-course-list {
+  margin-bottom: 0;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.major-course-item {
+  padding: 0.35rem 0;
+}
+
+.course-row {
+  display: flex;
+  gap: 0.65rem;
+  align-items: baseline;
+}
+
+.course-code {
+  flex: 0 0 7.25rem;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  color: $ink-strong;
+}
+
+.course-detail {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: $body-text;
+}
+
+@media (max-width: 520px) {
+  .course-row {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .course-code {
+    flex: none;
+  }
+}
+
+.catalog-plan {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+
+  h4 {
+    font-size: 1rem;
+  }
+}
+
+.catalog-plan-list {
+  margin-bottom: 0;
+}
+
+.catalog-plan-item {
+  padding: 0.2rem 0;
+  margin-bottom: 0.25rem;
+  color: $body-text;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.sample-plan-term {
+  margin-bottom: 0.25rem;
+}
+
+.btn-primary {
+  background-color: $purdue-gold;
+  border-color: $purdue-gold;
+  color: $purdue-black;
+
+  &:hover,
+  &:focus {
+    background-color: $purdue-gold-dark;
+    border-color: $purdue-gold-dark;
+    color: $purdue-black;
+  }
+}
+
+.site-footer {
+  padding: 1.25rem 1rem;
+  background: $purdue-gold;
+  text-align: center;
+}
+
+.site-footer-text {
+  font-size: 0.875rem;
+  color: $footer-ink;
+  margin: 0;
+}

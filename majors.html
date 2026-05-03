@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Majors | Purdue Applied and Creative Computing</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="visually-hidden-focusable skip-link" href="#main-content">Skip to main content</a>
+
+    <nav class="navbar navbar-expand-lg navbar-dark acc-navbar" aria-label="Primary">
+      <div class="container">
+        <span class="navbar-brand fw-semibold mb-0">Applied and Creative Computing</span>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./majors.html" aria-current="page">Majors</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="./quiz.html">Quiz</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="bg-dark text-light py-5">
+      <div class="container">
+        <h1 class="display-6 fw-bold">Undergraduate majors</h1>
+        <p class="lead mb-0">Open a program for courses and requirements.</p>
+      </div>
+    </header>
+
+    <main id="main-content" class="container py-5">
+      <section class="mb-5" aria-labelledby="majors-heading">
+        <h2 id="majors-heading" class="h3 mb-4">Majors</h2>
+        <div id="majors-grid" class="row g-4"></div>
+      </section>
+    </main>
+
+    <div class="modal fade" id="coursesModal" tabindex="-1" aria-labelledby="coursesModalLabel" aria-hidden="true" aria-describedby="modal-major-description">
+      <div class="modal-dialog modal-xl modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3 class="modal-title h5" id="coursesModalLabel">Program</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p id="modal-major-description" class="modal-major-blurb text-secondary"></p>
+            <div id="modal-courses-content"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p class="site-footer-text">2026, Purdue School of Applied and Creative Computing</p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./majors-data.js"></script>
+    <script src="./catalog-plans.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

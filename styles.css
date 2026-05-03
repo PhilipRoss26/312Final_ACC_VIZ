@@ -1,0 +1,183 @@
+body {
+  background: #f8f9fa;
+}
+
+.acc-navbar {
+  background: #000000;
+}
+.acc-navbar .navbar-brand,
+.acc-navbar .nav-link {
+  color: #ffffff;
+}
+.acc-navbar .nav-link:hover,
+.acc-navbar .nav-link:focus,
+.acc-navbar .navbar-nav .nav-link.active {
+  color: #cfb991;
+}
+
+.home-hero__img {
+  display: block;
+  width: 100%;
+  max-height: min(520px, 72vh);
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -3rem;
+  z-index: 2000;
+  background: #cfb991;
+  color: #000000;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.25rem;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+.major-card {
+  --bs-card-border-color: #cfb991;
+}
+.major-card img {
+  height: 190px;
+  object-fit: cover;
+}
+.major-card .card-text {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.quiz-section {
+  --bs-border-color: #cfb991;
+  background: #ffffff;
+}
+
+.question-card {
+  background: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.letter-spacing-sm {
+  letter-spacing: 0.045em;
+}
+
+.modal-major-blurb {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  margin-bottom: 1rem;
+}
+
+.modal-course-section {
+  margin-bottom: 0.5rem;
+}
+
+.modal-section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6c757d;
+  margin-bottom: 0.5rem;
+}
+
+.modal-career-list {
+  line-height: 1.5;
+}
+
+.modal-career-item {
+  margin-bottom: 0.35rem;
+  color: #343a40;
+}
+
+.major-course-list {
+  margin-bottom: 0;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.major-course-item {
+  padding: 0.35rem 0;
+}
+
+.course-row {
+  display: flex;
+  gap: 0.65rem;
+  align-items: baseline;
+}
+
+.course-code {
+  flex: 0 0 7.25rem;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  color: #1a1a1a;
+}
+
+.course-detail {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: #343a40;
+}
+
+@media (max-width: 520px) {
+  .course-row {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  .course-code {
+    flex: none;
+  }
+}
+.catalog-plan {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+.catalog-plan h4 {
+  font-size: 1rem;
+}
+
+.catalog-plan-list {
+  margin-bottom: 0;
+}
+
+.catalog-plan-item {
+  padding: 0.2rem 0;
+  margin-bottom: 0.25rem;
+  color: #343a40;
+}
+.catalog-plan-item:last-child {
+  margin-bottom: 0;
+}
+
+.sample-plan-term {
+  margin-bottom: 0.25rem;
+}
+
+.btn-primary {
+  background-color: #cfb991;
+  border-color: #cfb991;
+  color: #000000;
+}
+.btn-primary:hover, .btn-primary:focus {
+  background-color: #b7a57d;
+  border-color: #b7a57d;
+  color: #000000;
+}
+
+.site-footer {
+  padding: 1.25rem 1rem;
+  background: #cfb991;
+  text-align: center;
+}
+
+.site-footer-text {
+  font-size: 0.875rem;
+  color: #1a1a1a;
+  margin: 0;
+}
